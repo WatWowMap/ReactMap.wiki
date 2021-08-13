@@ -19,15 +19,18 @@
     ],
 
 // Add your icon styles here, only "name" and "path" are required.
-// It's okay if your repo only has some of the folders. ReactMap will automatically search for the folders and only list what is found.
-// ie, if you make a custom repo with only Gyms, your custom icon set will only be listed in the Gyms icon section for your users to select.
+// It's okay if your repo only has some of the folders. ReactMap will automatically 
+//    search for the folders and only list what is found.
+// ie, if you make a custom repo with only Gyms, your custom icon set will only be 
+//    listed in the Gyms icon section for your users to select.
 
     "styles": [
       {
         "name": "Default",
         "path": "https://raw.githubusercontent.com/WatWowMap/wwm-uicons/main/",
 
-// Modifiers for each icon set are completely optional. They can be enabled for the same top level folders supported by UICONS.
+// Modifiers for each icon set are completely optional. They can be enabled for the same 
+//    top level folders supported by UICONS.
 // Modifier values are generally multipliers, so only small adjustments are usually necessary.
 // Special modifier notes are noted below
 // The defaults for offSetX, offSetY, and sizeMultiplier are 1, for reference.
@@ -77,7 +80,8 @@
       },
       {
 
-// Pokedave's repo is currently incomplete and the branch doesn't follow UICONS very well, so some things might be broken.
+// Pokedave's repo is currently incomplete and the branch doesn't follow UICONS very well
+//     so some things might be broken.
 
         "name": "PokeDave",
         "path": "https://raw.githubusercontent.com/jepke/pokedave_shuffle_icons_-PMSF-/master/UICONS/",
@@ -88,7 +92,8 @@
             "sizeMultiplier": 1.15
           },
 
-// "invasion" also includes "removeQuest" prop which will only show invasions when a stop has an invasion and a quest, similar to PMSF.
+// "invasion" also includes "removeQuest" prop which will only show invasions when a stop 
+//    has an invasion and a quest, similar to PMSF.
 
           "invasion": {
             "offsetX": 0.05,
@@ -97,7 +102,7 @@
             "removeQuest": true
           },
 
-// "manualPopup" is for making small adjustments to the popup position if you really move the icons around
+// "manualPopup" is for making small adjustments to the popup position
 
           "pokestop": {
             "sizeMultiplier": 2,
@@ -107,7 +112,8 @@
       }
     ],
 
-// Here you can override the sizes for each of the categories. Most them follow the same UICONS parent folder structure but with some additions for ReactMap.
+// Here you can override the sizes for each of the categories. 
+// Most them follow the same UICONS parent folder structure but with some additions for ReactMap.
 
     "sizes": {
       "device": {
