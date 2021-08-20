@@ -66,7 +66,7 @@
             "sizeMultiplier": 2
           },
           "pokestop": {
-            "sizeMultiplier": 2,
+            "sizeMultiplier": 2
           }
         }
       },
