@@ -18,6 +18,13 @@
       "weather"
     ],
 
+Default Icons section can be used to set your defaults to a mix of different style combinations if desired
+
+   "defaultIcons": {
+      "pokemon": "PMSF",
+      "raid": "Home",
+   },
+
 // Add your icon styles here, only "name" and "path" are required.
 // It's okay if your repo only has some of the folders. ReactMap will automatically 
 //    search for the folders and only list what is found.
