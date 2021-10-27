@@ -3,10 +3,11 @@ Below is the full `default.json` file and explanations for all of the values.
 {
   "interface": "0.0.0.0",
   "port": 8080,                                                    //port that ReactMap is being hosted on
-  "localeSelection": ["en", "de", "pl", "es", "fr", "it", "jp"],   //available languages on the client side
+  "localeSelection": ["en", "de", "pl", "es", "fr"],               //available languages on the client side
   "devOptions": {
     "enabled": false,                                              //enables extra logging for development
     "graphiql": false,                                             //enables 'http://interface:port/graphql' for debugging
+    "queryDebug": false,                                           //enables query debug statements
     "clientPath": "../../dist"                                     //sets a custom client path
   },
   "api": {
@@ -17,17 +18,19 @@ Below is the full `default.json` file and explanations for all of the values.
       "requests": 1000                                             //# of requests allowed within that rate limit period
     },
     "pvpMinCp": {
-      "great": 1400,                                               //min CP for Great League PVP filtering
-      "ultra": 2400                                                //min CP for Ultra League PVP filtering
+      "great": 1400,                                               //min CP for RDM Great League PVP filtering
+      "ultra": 2400                                                //min CP for RDM Ultra League PVP filtering
     },
     "queryAvailable": {                                            //setting quests, raids, or nests to false queries PogoInfo instead
-      "pokemon": true,                                             //queries local database to find what Pokemon are currently active
-      "quests": false,                                             //queries local database to find general Pokestop active info
-      "raids": false,                                              //queries local database to find what Raids are currently active
+      "pokemon": false,                                             //queries local database to find what Pokemon are currently active
+      "quests": true,                                             //queries local database to find general Pokestop active info
+      "raids": true,                                              //queries local database to find what Raids are currently active
       "nests": false                                               //queries local database to find what Nests are currently active
     },
-    "weatherCellLimit": 3                                          //# of days of weather cell history to display
+    "weatherCellLimit": 3,                                         //# of days of weather cell history to display
+    "searchResultsLimit": 15                                       //# of search results to return globally
   },
+  "multiDomains": {},                                              //Keys are set to the full host of the domain you wish to customize, any properties from the below "map" obj can be added to this 
   "map": {
     "title": "ReactMap",                                           //page Title
     "headerTitle": "ReactMap",                                     
@@ -47,55 +50,27 @@ Below is the full `default.json` file and explanations for all of the values.
     "scanCellsZoom": 13,                                           //zoom for the client to load scan cells
     "submissionZoom": 15,                                          //zoom for the client to load submission cells
     "legacyPkmnFilter": true,                                      //enable MapJS string based filter
+    "enableQuestRewardTypeFilters": false,                         //enables fallback filters for quest reward types, if individual filters are not available
+    "fetchLatestInvasions": true,                                  //fetches latest invasions from remote repo
+    "invasionCacheHrs": 1,                                         //number of hours to cache latest invasions
+    "questMessage": "",                                            //custom message to indicate whether a quest requires holding an AR task or not
+    "navigationControls": "react"                                  //navigation controls type, can be set to "react" or "leaflet"
     "theme": {
       "primary": "#ff5722",                                        //sets primary color, would recommend something brighter
       "secondary": "#00b0ff",                                      //sets secondary color, would recommend something darker
       "drawer": "temporary"                                        //sets default drawer style, "temporary" or "permanent"
     },
     "clusterZoomLevels": {                                         //zoom level to cluster respective categories
+      "forcedClusterLimit: 2500                                    //# of items that are loaded before clustering is forced
       "gyms": 13,
       "pokestops": 14,
       "pokemon": 15,
       "portals": 14,
       "spawnpoints": 12
     },
-    "iconSizes": {                                                 //sets client icon sizes for sm/md/lg/xl selectors
-      "devices": {                                                 //for devices
-        "sm": 15,
-        "md": 30,
-        "lg": 50,
-        "xl": 70
-      },
-      "nests": {                                                   //for nests
-        "sm": 20,
-        "md": 40,
-        "lg": 60,
-        "xl": 80
-      },
-      "gyms": {                                                    //sets raids and gyms
-        "sm": 20,
-        "md": 35,
-        "lg": 50,
-        "xl": 65
-      },
-      "pokestops": {                                               //sets everything related to Pokestops
-        "sm": 15,
-        "md": 25,
-        "lg": 35,
-        "xl": 45
-      },
-      "pokemon": {                                                 //sets Pokemon
-        "sm": 20,
-        "md": 40,
-        "lg": 60,
-        "xl": 80
-      },
-      "spawnpoints": {                                             //sets spawnpoints
-        "sm": 0.5,
-        "md": 1,
-        "lg": 2,
-        "xl": 3
-      }
+    "messageOfTheDay": {                                           //message of the day options
+      "index": 0,                                                  //set the index to check against your users local cache to make sure they view the latest message
+      "messages": []                                               //set any number of messages here, either strings or objects with "header", "body", and "footer" properties
     }
   },
   "clientSideOptions": {                                           //these are the default values for client side options
@@ -106,6 +81,10 @@ Below is the full `default.json` file and explanations for all of the values.
       "clustering": true,                                          //clustering for gyms/raids
       "raidTimers": false,                                         //shows all raid timers
       "interactionRanges": false                                   //interaction range circles for gyms
+      "showExBadge": false,                                        //Show EX Badge on eligible gyms on the map
+      "showArBadge": false,                                        //Show AR badge on eligible gyms on the map
+      "raidLevelBadges": false,                                    //Show raid level badge on gyms with raids
+      "raidsOr": true                                              //Toggles And/OR raid filtering (by raid level and individual monsters)
     },
     "pokestops": {                                                 //client side pokestop options
       "clustering": true,                                          //clustering for pokestops
@@ -113,6 +92,8 @@ Below is the full `default.json` file and explanations for all of the values.
       "lureTimers": false,                                         //shows all lure timers
       "interactionRanges": false,                                  //interaction range circles for pokestops
       "madQuestText": false                                        //shows native quest text (MAD only)
+      "hasQuestIndicator": true,                                   //Pokestop will be alternative color if uicons repo supports it
+      "showArBadge": false                                         //Show AR badge on eligible Pokestops on the map
     },
     "pokemon": {                                                   //client side pokemon options
       "clustering": true,                                          //clustering for pokemon
@@ -120,7 +101,10 @@ Below is the full `default.json` file and explanations for all of the values.
       "legacyFilter": false,                                       //enables MapJS string based filter
       "ivCircles": false,                                          //shows IV badges on pokemon
       "minIvCircle": 90,                                           //min IV to show an IV badge
+      "showDexNumInPopup": false,                                  //Dex # instead of pokemon image in popup
+      "pvpMega": false,                                            //Mega PVP Stats
       "interactionRanges": false,                                  //interaction range circles for pokemon
+      "linkGlobalAndAdvanced": false,                              //Links global and advanced pokemon menus
       "glow": [                                                    //Unlimited number of glow options can be added to this array
         {"name": "Hundo", "perm": "iv", "num": 100, "value": "#ff1744", "op": "=" },
         {"name": "Top 3 Ranks", "perm": "pvp", "num": 3, "value": "#0000ff", "op": "<=" },
@@ -147,6 +131,7 @@ Below is the full `default.json` file and explanations for all of the values.
       "pokemon": true                                              //all raid bosses enabled
     },
     "nests": {                                                     //nests
+      "enabled": false,
       "polygons": false,                                           //nest polygons
       "pokemon": false,                                            //nest pokemon markers
       "allPokemon": true                                           //all nest pokemon
@@ -195,7 +180,11 @@ Below is the full `default.json` file and explanations for all of the values.
     "settings": {                                                  //general database settings
       "userTableName": "users",                                    //custom user table name
       "sessionTableName": "session",                               //custom session table name
-      "leagues": ["great", "ultra"]                                //if using Chuck to parse data you can add any number of leagues here
+      "leagues": []                                                //if using Chuck to parse data you can add any number of leagues here, see readme
+      "migrationTableName": "knex_migrations",                     //custom migration table name
+      "reactMapHandlesPvp": false,                                 //enables pvp via Ohbem if your scanner doesn't support it
+      "pvpLevels": [],                                             //levels for pvp ([40, 50]) etc
+      "hideOldQuests": true                                        //hides old quests from the previous day
     },
     "schemas": {                                                   //supports an unlimited number of databases added in this section
       "scanner": {                                                 //keys can be called whatever you want
@@ -221,6 +210,7 @@ Below is the full `default.json` file and explanations for all of the values.
     }
   },
   "alwaysEnabledPerms": [],                                        //perms that don't require discord login (only if discord is enabled)
+  "excludeFromTutorial": [],                                       //perm mentions to exclude from the tutorial and user profile page, ie. devices
   "discord": {
     "enabled": false,                                              //enables discord authentication
     "logChannelId": "",                                            //discord log channel for authentication records (string)
@@ -233,6 +223,9 @@ Below is the full `default.json` file and explanations for all of the values.
     "allowedGuilds": [],                                           //allowed discord guilds
     "blockedGuilds": [],                                           //users in these guilds cannot access the map
     "allowedUsers": [],                                            //these users will have access to everything
+    "areaRestrictions": [                           
+       { areas: [], roles: [] }                                   // Areas and Discord Roles configurable for adding area restrictions to your map
+    ]
     "perms": {                                                     //perms
       "map": {                                                     //view map, users won't be able to login without this
         "enabled": true,                                           //if set to false, this perm won't be available to anyone
@@ -346,11 +339,6 @@ Below is the full `default.json` file and explanations for all of the values.
     },
     "Intel": {
       "url": "https://intel.ingress.com/intel?pll={x},{y}"
-    }
-  },
-  "icons": {                                                       //icons to display on frontend, you can add more
-    "Default": {
-      "path": "https://mygod.github.io/pokicons/v2"
     }
   },
   "rarity": {                                                      //custom rarity tiers for masterfile generation
