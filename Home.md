@@ -19,15 +19,15 @@ Once you join, be sure to add the ReactMap role by going to the #bot channel and
 |-----------|:--------:|:---------:|
 | Deutsch   | &#10003; |  &#10003; |
 | English   | &#10003; |  &#10003; |
-| Spanish   | &#10003; |  &#10003; |
-| French    | &#10003; |  &#10003; |
-| Polish    | &#10003; |           |
-| Japanese  |          |  &#10003; |
-| Italian   |          |  &#10003; |
-| Chinese   |          |  &#10003; |
-| Brazilian |          |  &#10003; |
-| Russian   |          |  &#10003; |
-| Korean    |          |  &#10003; |
-| Thai      |          |  &#10003; |
+| Español   | &#10003; |  &#10003; |
+| Français  | &#10003; |  &#10003; |
+| Polskie   | &#10003; |           |
+| 日本       |          |  &#10003; |
+| Italiano  |          |  &#10003; |
+| 台湾普通话  |          |  &#10003; |
+| Portugues |          |  &#10003; |
+| Pоссийский|          |  &#10003; |
+| 한국인      |          |  &#10003; |
+| ไทย       |          |  &#10003; |
 
 See [Adding New Locales](https://github.com/WatWowMap/ReactMap/wiki/5.-Additional-Info#adding-new-locales) if you want to add your locale.
