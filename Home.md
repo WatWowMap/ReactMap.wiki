@@ -26,7 +26,7 @@ Once you join, be sure to add the ReactMap role by going to the #bot channel and
 | Italiano  |          |  &#10003; |
 | 台湾普通话  |          |  &#10003; |
 | Portugues |          |  &#10003; |
-| Pоссийский|          |  &#10003; |
+| Русский   |          |  &#10003; |
 | 한국인      |          |  &#10003; |
 | ไทย       |          |  &#10003; |
 
