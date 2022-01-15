@@ -15,7 +15,7 @@ If you get stuck, join us on [Discord](https://discord.gg/zZ9h9Xa)!
 Once you join, be sure to add the ReactMap role by going to the #bot channel and typing `.add reactmap`. From there, you will get access to the ReactMap support channels.  
 
 ## Translated Locales
-| Locale    | Game Assets | Manually  | Automated  |
+| Locale    | Game Assets | Human     | Machine    |
 |-----------|:-----------:|:---------:|:----------:|
 | English   |  &#10003;   |  &#10003; |            |
 | Deutsch   |  &#10003;   |  &#10003; |            |
