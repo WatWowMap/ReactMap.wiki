@@ -10,6 +10,8 @@ Before beginning setup, be sure you have fulfilled the prerequisites:
 
 Setup instructions and config explanations can be found using the sidebar. 
 
+**Some instructions may only be relevant for features found on the `develop` branch, if something seems missing from the config but mentioned on this Wiki, be sure to move to that branch!**
+
 If you get stuck, join us on [Discord](https://discord.gg/zZ9h9Xa)!
 
 Once you join, be sure to add the ReactMap role by going to the #bot channel and typing `.add reactmap`. From there, you will get access to the ReactMap support channels.  
