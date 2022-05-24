@@ -33,4 +33,4 @@ If you get stuck, join us on [Discord](https://discord.gg/EYYsKPVawn)!
 | 台湾普通话  | &#10003;    |           |  &#10003;  |
 | 한국인      | &#10003;    |           |  &#10003;  |
 
-See [Adding New Locales](https://github.com/WatWowMap/ReactMap/wiki/5.-Additional-Info#adding-new-locales) if you want to add your locale.
+See [Adding New Locales](https://github.com/WatWowMap/ReactMap/wiki/08.-Additional-Info#adding-new-locales) if you want to add your locale.
