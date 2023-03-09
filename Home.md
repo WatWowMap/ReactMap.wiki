@@ -2,9 +2,9 @@
 
 Before beginning setup, be sure you have fulfilled the prerequisites:
 ```
-- NodeJS (V16+)
-- MySQL (Only 8.0+ has been tested)
-- Or MariaDB (10.4 has been tested)
+- NodeJS (V18+)
+- MySQL (V8+)
+- Or MariaDB (v10+ has been tested)
 - Yarn (npm install -g yarn)
 ```
 
