@@ -22,15 +22,15 @@ If you get stuck, join us on [Discord](https://discord.gg/EYYsKPVawn)!
 | Français  |  &#10003;   |  &#10003; |            |
 | Español   |  &#10003;   |  &#189;   |    &#189;  |
 | Nederlands|             |  &#10003; |            |
-| Polskie   |             |  &#10003; |            |
+| Polski    |             |  &#10003; |            |
 | Svenska   |             |           |  &#10003;  |
 | Italiano  | &#10003;    |           |  &#10003;  |
-| Portugues | &#10003;    |           |  &#10003;  |
+| Português | &#10003;    |           |  &#10003;  |
 | Русский   | &#10003;    |           |  &#10003;  |
 | Türkçe    | &#10003;    |           |
 | ไทย       | &#10003;    |           |  &#10003;  |
-| 日本       | &#10003;    |           |  &#10003;  |
+| 日本語     | &#10003;    |           |  &#10003;  |
 | 台湾普通话  | &#10003;    |           |  &#10003;  |
-| 한국인      | &#10003;    |           |  &#10003;  |
+| 한국어      | &#10003;    |           |  &#10003;  |
 
 See [Adding New Locales](https://github.com/WatWowMap/ReactMap/wiki/08.-Additional-Info#adding-new-locales) if you want to add your locale.
